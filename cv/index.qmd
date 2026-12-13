@@ -1,12 +1,12 @@
 ---
 title: "Jody Park's CV"
 description: "Jody Park's CV"
-date: 2026-10-28
+date: 2026-11-30
 published-title: "CV Last Updated"
 engine: knitr
 freeze: false
 cv:
-  pdf: "+CV_JODY_PARK_261028.pdf"   # update cv file
+  pdf: "+CV_JODY_PARK_261130.pdf"   # update cv file
 ---
 
 ```{css, echo=FALSE}

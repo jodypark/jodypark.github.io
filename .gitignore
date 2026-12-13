@@ -12,7 +12,7 @@ __pycache__/
 /.quarto/
 **/*.quarto_ipynb
 
-# CV LaTeX build artifacts (keep source files and final CV PDFs trackable)
+# CV LaTeX build artifacts (keep final CV PDFs trackable)
 /cv/*.aux
 /cv/*.fdb_latexmk
 /cv/*.fls
@@ -22,6 +22,7 @@ __pycache__/
 /cv/cv-template.pdf
 
 # Keep local CV source and build helpers out of the public repository
-/cv/+CV_JODY_PARK_*.qmd
-/cv/cv-preserve-latex.lua
-/cv/cv-template.tex
+/cv/*.qmd
+!/cv/index.qmd
+/cv/*.lua
+/cv/*.tex

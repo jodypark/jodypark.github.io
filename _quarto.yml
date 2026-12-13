@@ -1,5 +1,10 @@
 project:
   type: website
+  render:
+    - "*.qmd"
+    - "!cv/+CV_JODY_PARK_*.qmd"
+  resources:
+    - "cv/+CV_JODY_PARK_*.pdf"
 
 website:
   title: "Jody Park"
