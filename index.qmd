@@ -35,7 +35,7 @@ I’m a second-year dual-title PhD student in [Political Science](https://polisc
 I study the politics of U.S. federal agencies. 
 Agencies hold policy preferences of their own, which I call agency ideology. I ask how agency ideology is shaped, and how it shapes what agencies do: how they award contracts, share information with Congress and interest groups, and write rules. I examine agency ideology from three angles: (1) within the agency, (2) between the agency and its overseers and interest groups, and (3) in its interaction with local politics.
 
-I use administrative data, text analysis, network analysis, and causal inference models to study these questions. My recent work asks whether agencies favor the president's campaign donors when awarding contracts, and whether this favoritism is stronger in agencies that share the president's ideology.
+I use administrative data, text analysis, network analysis, and causal inference models to study these questions. My recent work asks whether federal contracts awarded to firms that donate to the president's party carry more signs of favoritism, and how that pattern varies with presidential control and with how closely agency officials' views align with the president's.
 
  
 My research starts with the people agencies are meant to serve. I want to keep asking how agencies work and whom they actually reach. Beyond academia, I hope to share what I learn and create with policymakers and the public, so that we can bring our experiences together and make government more accessible to people from diverse backgrounds.
