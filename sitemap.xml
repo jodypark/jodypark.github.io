@@ -1,23 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jodypark.github.io/index.html</loc>
-    <lastmod>2026-11-16T05:42:42.702Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jodypark.github.io/cv/index.html</loc>
-    <lastmod>2026-10-28T07:22:50.776Z</lastmod>
-  </url>
-  <url>
     <loc>https://jodypark.github.io/teaching/index.html</loc>
     <lastmod>2026-10-28T15:23:34.507Z</lastmod>
   </url>
   <url>
-    <loc>https://jodypark.github.io/research/index.html</loc>
-    <lastmod>2026-10-28T15:23:36.833Z</lastmod>
+    <loc>https://jodypark.github.io/index.html</loc>
+    <lastmod>2026-11-16T05:45:55.612Z</lastmod>
   </url>
   <url>
-    <loc>https://jodypark.github.io/cv/+CV_JODY_PARK_261028.html</loc>
-    <lastmod>2026-10-28T15:23:07.286Z</lastmod>
+    <loc>https://jodypark.github.io/cv/index.html</loc>
+    <lastmod>2026-12-13T03:49:06.617Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jodypark.github.io/research/index.html</loc>
+    <lastmod>2026-10-28T15:23:36.833Z</lastmod>
   </url>
 </urlset>
